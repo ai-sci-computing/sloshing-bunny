@@ -1,0 +1,5 @@
+build/
+doxygen_output/
+imgui.ini
+*.pdf
+.DS_Store
